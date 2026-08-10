@@ -1,0 +1,3 @@
+authentic-record=IR-41773-REOPENED
+incident=archive reopened
+flag=NxCTF{incident_41773_reopened}

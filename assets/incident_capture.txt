@@ -1,0 +1,7 @@
+SYNTHETIC PCAP EXPORT — packet payload excerpt
+noise: UDP 5353
+HTTP/1.1 200 OK
+Server: Apache/2.4.49
+X-Archive: export
+GET /export/index.txt HTTP/1.1
+GET /export/%2e%2e/%2e%2e/portal-evidence/index.txt HTTP/1.1

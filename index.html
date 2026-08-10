@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NX // The Forgotten Incident</title>
+  <meta name="description" content="A forensic web investigation challenge.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="grain"></div>
+  <header class="topbar">
+    <a class="brand" href="#top"><span class="brand-mark">NX</span><span>NETWORK<br><em>EXPLORATION</em></span></a>
+    <nav><a href="#brief">Brief</a><a href="#evidence">Evidence</a><a href="#submit">Submit</a></nav>
+    <div class="status"><span class="pulse"></span>CASE OPEN</div>
+  </header>
+  <main id="top">
+    <section class="hero" id="brief">
+      <div class="eyebrow"><span>CASE FILE 0417</span><span class="rule"></span><span>FORENSICS / WEB</span></div>
+      <h1>The Forgotten<br><span>Incident</span></h1>
+      <p class="lede">An abandoned response portal still has a story to tell. Reconstruct the breach, follow the evidence, and recover what was buried.</p>
+      <div class="hero-actions"><a class="button primary" href="#evidence">Open case file <span>↘</span></a><a class="button ghost" href="#brief">Read the brief</a></div>
+      <div class="hero-stamp"><span>NXCTF</span><strong>HARD</strong><small>ONE CASE · NO HINTS</small></div>
+    </section>
+    <section class="brief-grid">
+      <article class="brief-card"><span class="index">01</span><h2>What happened?</h2><p>A company’s incident portal was abandoned mid-investigation. The remaining network traces are incomplete, the logs are out of order, and a final evidence record is missing.</p></article>
+      <article class="brief-card"><span class="index">02</span><h2>Your assignment</h2><p>Work as the investigator. Use the supplied artifacts, identify the server history, navigate the isolated archive, and correlate the surviving evidence.</p></article>
+      <article class="brief-card"><span class="index">03</span><h2>What you need</h2><p>Curiosity, a packet viewer, a text editor, and patience. Everything else is in the case file. The environment is synthetic and safe.</p></article>
+    </section>
+    <section class="evidence" id="evidence">
+      <div class="section-heading"><div><div class="eyebrow">THE CASE FILE</div><h2>Evidence locker</h2></div><span class="count">02 ARTIFACTS</span></div>
+      <div class="evidence-grid">
+        <a class="evidence-card" href="assets/incident_capture.txt" download><div class="file-icon">⌁</div><div><span class="file-type">NETWORK TRANSCRIPT</span><h3>incident_capture.txt</h3><p>Payload excerpts from the night the portal went quiet.</p></div><span class="download">↓</span></a>
+        <a class="evidence-card" href="assets/damaged_access.log" download><div class="file-icon">≡</div><div><span class="file-type">ACCESS LOG</span><h3>damaged_access.log</h3><p>Reordered requests recovered from the response console.</p></div><span class="download">↓</span></a>
+      </div>
+    </section>
+    <section class="portal-panel"><div><div class="eyebrow">ISOLATED SERVICE</div><h2>Archive export portal</h2><p>The evidence portal is part of the case. It exposes only synthetic files and cannot reach this machine’s filesystem.</p></div><a class="button primary" href="/portal/" target="_blank">Enter portal <span>↗</span></a></section>
+    <section class="submit" id="submit">
+      <div class="submit-copy"><div class="eyebrow">CLOSE THE CASE</div><h2>Submit your<br><span>finding.</span></h2><p>When the evidence points to the final record, submit the flag below. Take your time—the case only closes once.</p></div>
+      <form id="flag-form" class="flag-form"><label for="flag">FLAG FORMAT</label><div class="input-row"><input id="flag" name="flag" autocomplete="off" placeholder="NxCTF{...}" required><button class="button primary" type="submit">Verify <span>→</span></button></div><div id="result" class="result" role="status"></div></form>
+    </section>
+  </main>
+  <footer><span>NX / NETWORK EXPLORATION</span><span>CASE 0417 · 2026</span><span>BUILT FOR FORENSIC MINDS</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
