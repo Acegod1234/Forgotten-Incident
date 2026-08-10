@@ -1,9 +1,7 @@
 {
   "version": 2,
-  "routes": [
-    { "src": "/api/(.*)", "dest": "/api/$1.js" },
-    { "src": "/portal/?$", "dest": "/api/portal?path=/" },
-    { "src": "/portal/(.*)", "dest": "/api/portal?path=/$1" },
-    { "src": "/(.*)", "dest": "/$1" }
+  "rewrites": [
+    { "source": "/portal", "destination": "/api/portal?path=/" },
+    { "source": "/portal/:path*", "destination": "/api/portal?path=/:path*" }
   ]
 }

@@ -2,7 +2,7 @@
 
 ## Railway
 
-Deploy this `site/` directory as a Node service. Railway will run `npm start`; set `CTF_FLAG` if desired. No database is required.
+Deploy this `site/` directory as a Node service. Railway will run `npm start` (`railway-server.js`); set `CTF_FLAG` if desired. No database is required.
 
 ## Vercel
 
