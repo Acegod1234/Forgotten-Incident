@@ -1,5 +1,5 @@
 const http = require('http'), fs = require('fs'), path = require('path'), url = require('url');
-const root = __dirname, portalRoot = path.join(root, 'portal-evidence');
+const root = path.resolve(__dirname, '..'), portalRoot = path.join(root, 'portal-evidence');
 const flag = process.env.CTF_FLAG || 'NxCTF{incident_41773_reopened}';
 const mime = {'.html':'text/html','.css':'text/css','.js':'text/javascript','.txt':'text/plain','.log':'text/plain'};
 function send(res, code, body, type='text/plain'){res.writeHead(code, {'Content-Type':type});res.end(body)}

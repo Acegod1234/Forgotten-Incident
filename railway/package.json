@@ -1,0 +1,5 @@
+{
+  "name": "forgotten-incident-railway",
+  "private": true,
+  "scripts": { "start": "node server.js" }
+}
